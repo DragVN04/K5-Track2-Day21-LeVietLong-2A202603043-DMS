@@ -2,6 +2,25 @@
 
 Machine: macOS 26 (Darwin 25.5, Apple Silicon). CVAT Community 2.75.1 (Docker, localhost:8080). No GPU.
 
+## Kiểm nhãn state g01-c1 trên CVAT local ngày 07/12/2026
+
+| Phần kiểm | Kết quả |
+|---|---|
+| CVAT và `normalize` | Đọc lại một track `face_state` với 23 keyframe. Bản xuất nhãn có đủ 480/480 frame quan sát được. |
+| `check` | 0 blocker, 0 error, 1 review `EVENT_DURATION` tại frame 468–479. Hai đoạn nhắm mắt đủ ngưỡng ở frame 18–33 và 278–293. Đoạn sát cuối clip có trạng thái `pending`. |
+| `python -m dms_lab preflight --cvat off` | 24 kiểm tra, 0 FAIL, 2 WARN do `ffmpeg` và `ffprobe` chưa có trong PATH. |
+| `python -m pytest -q` | 78 passed, 7 skipped với `PYTHONUTF8=1`. Lần chạy theo encoding mặc định của Windows gặp lỗi đọc HTML UTF-8 trong `test_report_html_escapes`. |
+| `python -m dms_lab demo rehearse --mode offline` | PASS trên bộ dữ liệu diễn tập offline. |
+
+## Kiểm nhãn landmark g01-c1 trên CVAT local ngày 07/12/2026
+
+| Phần kiểm | Kết quả |
+|---|---|
+| CVAT và `normalize` | Đọc lại 4 group trên 4 ảnh. Mỗi group có 1 box `face`, 7 skeleton và đủ 50 điểm. Tổng cộng 191 điểm `visible` và 9 điểm `occluded`. |
+| `check` | 0 blocker, 0 error, 1 review `VISIBILITY_MIN` ở `matphai` của ảnh LaPa. Cụm này có 1 điểm thấy rõ và 7 điểm ước lượng do mặt quay nghiêng. |
+| `python -m pytest -q` | 78 passed, 7 skipped với `PYTHONUTF8=1`. |
+| `python -m dms_lab demo rehearse --mode offline` | PASS trên bộ dữ liệu diễn tập offline. |
+
 ## Kiểm lại sau khi sửa xác thực và rubric ngày 06/12/2026
 
 | Phần kiểm | Kết quả |

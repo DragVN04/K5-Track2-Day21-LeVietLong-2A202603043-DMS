@@ -26,6 +26,7 @@ instructor_private/
 /qc/
 submission.zip
 day21-g*-package.zip
+/day21-g*-package/
 submission/**/*.mp4
 submission/**/*.png
 submission/**/*.jpg

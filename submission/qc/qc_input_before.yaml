@@ -1,0 +1,24 @@
+layers:
+- name: A_state_frames
+  sample_n: 1432
+  confirmed_errors: 50
+- name: A_landmark_points
+  sample_n: 600
+  confirmed_errors: 294
+- name: B_events
+  sample_n: 3
+  confirmed_errors: 1
+permission_ok: true
+reference_ok: false
+guideline_ok: true
+coverage_ok: true
+review_complete: false
+notes:
+- Frame state kiểm theo lỗi đã xác nhận ở checkbox review và nhãn miệng ở c3. Loại
+  8 frame c2 outside khỏi mẫu số frame quan sát.
+- Điểm landmark kiểm quan hệ group với box, mỗi điểm tính tối đa một lần. Chưa đo
+  sai lệch tọa độ.
+- Event kiểm biên chính xác trên 3 đoạn đủ ngưỡng. Đoạn pending và lỗi false/unknown
+  trong đoạn che được ghi riêng.
+- Lượt gán lại c1 do cùng người phụ trách thực hiện. Chưa có bản gán độc lập. Các
+  lỗi ở c3 và visibility của c1r, c2r còn đang mở.

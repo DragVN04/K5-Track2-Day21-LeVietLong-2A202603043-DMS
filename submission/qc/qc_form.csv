@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,g01-c1/after,pass,,states.csv after: 480 frame/clip. Checker schema và tổ hợp mắt không có lỗi.,Codex,2026-12-07,68483fe04394
+A,A2,g01-c1,g01-c1/after,pass,,"Đối chiếu các đoạn mở, nửa nhắm và nhắm theo biến đổi mí trên video tổng hợp.",Codex,2026-12-07,68483fe04394
+A,A3,g01-c1,g01-c1/after,,,Đối chiếu track và cờ che khuất với bằng chứng hình ảnh trước khi xác nhận.,,,68483fe04394
+A,A4,g01-c1,g01-c1/after,pass,,clips.csv: modality được ghi theo gói tổng hợp. Giá trị trong manifest: synthetic_rgb.,Codex,2026-12-07,68483fe04394
+A,A5,g01-c1,g01-c1/after,pass,,states.csv after: mọi frame quan sát được có review_reason đều bật can_review.,Codex,2026-12-07,68483fe04394
+A,A6,g01-c1,g01-c1/after,pass,,"Bản after có một group khác 0 cho box và đủ 7 skeleton, 50 ID trên mỗi ảnh.",Codex,2026-12-07,68483fe04394
+A,A7,g01-c1,g01-c1/after,pass,"A7-d49317fb3b,A7-79878973dc,A7-0c128c6cb5",Đối chiếu 150 điểm ở ba ảnh tổng hợp. Chọn p13 ở đầu dưới nét sống mũi sau khi xem vùng mũi.,Codex,2026-12-07,68483fe04394
+A,A8,g01-c1,g01-c1/after,pass,,"Manifest có nguồn, giấy phép và permission_ref. Mỗi ảnh có một face role=driver.",Codex,2026-12-07,68483fe04394
+B,B1,g01-c1,g01-c1/after,pass,,events.csv after: mọi đoạn đều nằm trong clip và trong track quan sát được.,Codex,2026-12-07,68483fe04394
+B,B2,g01-c1,g01-c1/after,pass,,events.csv after: áp dụng ngưỡng 16/30 frame. Đoạn 12 frame cuối c1 là pending.,Codex,2026-12-07,68483fe04394
+B,B3,g01-c1,g01-c1/after,pass,,"Khớp biên nhắm mắt 18–33, 278–293 và đoạn cuối 468–479.",Codex,2026-12-07,68483fe04394
+B,B4,g01-c1,g01-c1/after,pass,"EVENT_STATE_CONFLICT-163e9921f0,EVENT_STATE_CONFLICT-b523d76993,EVENT_STATE_CONFLICT-8918121c1b",Đối chiếu lượt tự gán với video. Bản chính giữ hai event đủ ngưỡng và một đoạn pending cuối clip.,Codex,2026-12-07,68483fe04394
+B,B5,g01-c1,g01-c1/after,pass,,events.csv after: các sự kiện cùng loại không chồng nhau.,Codex,2026-12-07,68483fe04394
+B,B6,g01-c1,g01-c1/after,pass,,"Đã kiểm unknown/partial và outside bằng states.csv, events.csv và unknown.csv.",Codex,2026-12-07,68483fe04394
+B,B7,g01-c1,g01-c1/after,pass,,"Đối chiếu states.csv và events.csv với bản ZIP after, guideline dms-lab-v1.1.",Codex,2026-12-07,68483fe04394
+A,A6,g01-c1r,g01-c1r/after,,VISIBILITY_MIN-3b2676b20a,Đủ một group và 50 ID mỗi ảnh. Cần xác nhận visibility ở mắt hoặc lông mày trên ảnh LaPa.,,,68483fe04394
+A,A7,g01-c1r,g01-c1r/after,,,Đã chạy kiểm kiểu dữ liệu và phạm vi; chờ đối chiếu hình học hoặc review ảnh.,,,68483fe04394
+A,A8,g01-c1r,g01-c1r/after,pass,,"Manifest có nguồn, giấy phép và permission_ref. Mỗi ảnh có một face role=driver. Tâm box phù hợp với mặt chỉ định trong gói LaPa.",Codex,2026-12-07,68483fe04394
+A,A1,g01-c2,g01-c2/after,pass,,states.csv after: 480 frame/clip. Checker schema và tổ hợp mắt không có lỗi.,Codex,2026-12-07,68483fe04394
+A,A2,g01-c2,g01-c2/after,,,Cần xác nhận ngưỡng mí từ video c2; checker đã xác nhận tổ hợp enum.,,,68483fe04394
+A,A3,g01-c2,g01-c2/after,,,Đối chiếu track và cờ che khuất với bằng chứng hình ảnh trước khi xác nhận.,,,68483fe04394
+A,A4,g01-c2,g01-c2/after,pass,,clips.csv: modality được ghi theo gói tổng hợp. Giá trị trong manifest: simulated_gray.,Codex,2026-12-07,68483fe04394
+A,A5,g01-c2,g01-c2/after,pass,,states.csv after: mọi frame quan sát được có review_reason đều bật can_review.,Codex,2026-12-07,68483fe04394
+A,A6,g01-c2,g01-c2/after,pass,,"Bản after có một group khác 0 cho box và đủ 7 skeleton, 50 ID trên mỗi ảnh.",Codex,2026-12-07,68483fe04394
+A,A7,g01-c2,g01-c2/after,,,Đã chạy kiểm kiểu dữ liệu và phạm vi; chờ đối chiếu hình học hoặc review ảnh.,,,68483fe04394
+A,A8,g01-c2,g01-c2/after,pass,,"Manifest có nguồn, giấy phép và permission_ref. Mỗi ảnh có một face role=driver.",Codex,2026-12-07,68483fe04394
+B,B1,g01-c2,g01-c2/after,pass,,events.csv after: mọi đoạn đều nằm trong clip và trong track quan sát được.,Codex,2026-12-07,68483fe04394
+B,B2,g01-c2,g01-c2/after,pass,,events.csv after: áp dụng ngưỡng 16/30 frame. Đoạn 12 frame cuối c1 là pending.,Codex,2026-12-07,68483fe04394
+B,B3,g01-c2,g01-c2/after,n/a,,Bản c2 có các đoạn dưới ngưỡng và không có event positive.,Codex,2026-12-07,68483fe04394
+B,B4,g01-c2,g01-c2/after,,,Chờ gán độc lập hoặc review đối chiếu để xác nhận có thiếu hoặc thừa sự kiện.,,,68483fe04394
+B,B5,g01-c2,g01-c2/after,pass,,events.csv after: các sự kiện cùng loại không chồng nhau.,Codex,2026-12-07,68483fe04394
+B,B6,g01-c2,g01-c2/after,pass,,"Đã kiểm unknown/partial và outside bằng states.csv, events.csv và unknown.csv.",Codex,2026-12-07,68483fe04394
+B,B7,g01-c2,g01-c2/after,pass,,"Đối chiếu states.csv và events.csv với bản ZIP after, guideline dms-lab-v1.1.",Codex,2026-12-07,68483fe04394
+A,A6,g01-c2r,g01-c2r/after,,"VISIBILITY_MIN-a27e2b58aa,VISIBILITY_MIN-8e45081fbe,VISIBILITY_MIN-b4e10728cc,VISIBILITY_MIN-0fcbe79f1a",Đủ một group và 50 ID mỗi ảnh. Cần xác nhận visibility ở mắt hoặc lông mày trên ảnh LaPa.,,,68483fe04394
+A,A7,g01-c2r,g01-c2r/after,,,Đã chạy kiểm kiểu dữ liệu và phạm vi; chờ đối chiếu hình học hoặc review ảnh.,,,68483fe04394
+A,A8,g01-c2r,g01-c2r/after,pass,,"Manifest có nguồn, giấy phép và permission_ref. Mỗi ảnh có một face role=driver. Tâm box phù hợp với mặt chỉ định trong gói LaPa.",Codex,2026-12-07,68483fe04394
+A,A1,g01-c3,g01-c3/after,pass,,states.csv after: 480 frame/clip. Checker schema và tổ hợp mắt không có lỗi.,Codex,2026-12-07,68483fe04394
+A,A2,g01-c3,g01-c3/after,pass,,"Đối chiếu các đoạn mở, nửa nhắm và nhắm theo biến đổi mí trên video tổng hợp.",Codex,2026-12-07,68483fe04394
+A,A3,g01-c3,g01-c3/after,pass,,"Video: khẩu trang ở 70–99 và 349–381, tay ở 164–177, kính râm ở 217–246. Trạng thái mouth/eye là occluded.",Codex,2026-12-07,68483fe04394
+A,A4,g01-c3,g01-c3/after,pass,,clips.csv: modality được ghi theo gói tổng hợp. Giá trị trong manifest: synthetic_rgb.,Codex,2026-12-07,68483fe04394
+A,A5,g01-c3,g01-c3/after,pass,,states.csv after: mọi frame quan sát được có review_reason đều bật can_review.,Codex,2026-12-07,68483fe04394
+A,A6,g01-c3,g01-c3/after,pass,,"Bản after có một group khác 0 cho box và đủ 7 skeleton, 50 ID trên mỗi ảnh.",Codex,2026-12-07,68483fe04394
+A,A7,g01-c3,g01-c3/after,,,Đã chạy kiểm kiểu dữ liệu và phạm vi; chờ đối chiếu hình học hoặc review ảnh.,,,68483fe04394
+A,A8,g01-c3,g01-c3/after,pass,,"Manifest có nguồn, giấy phép và permission_ref. Mỗi ảnh có một face role=driver.",Codex,2026-12-07,68483fe04394
+B,B1,g01-c3,g01-c3/after,pass,,events.csv after: mọi đoạn đều nằm trong clip và trong track quan sát được.,Codex,2026-12-07,68483fe04394
+B,B2,g01-c3,g01-c3/after,pass,,events.csv after: áp dụng ngưỡng 16/30 frame. Đoạn 12 frame cuối c1 là pending.,Codex,2026-12-07,68483fe04394
+B,B3,g01-c3,g01-c3/after,pass,EVENT_STATE_CONFLICT-9661aa514b,"Biên bắt đầu lệch sớm 2 frame, trong dung sai 3 frame của B3. Nhãn chính xác theo guideline cần bắt đầu ở frame 282.",Codex,2026-12-07,68483fe04394
+B,B4,g01-c3,g01-c3/after,,,Chờ gán độc lập hoặc review đối chiếu để xác nhận có thiếu hoặc thừa sự kiện.,,,68483fe04394
+B,B5,g01-c3,g01-c3/after,pass,,events.csv after: các sự kiện cùng loại không chồng nhau.,Codex,2026-12-07,68483fe04394
+B,B6,g01-c3,g01-c3/after,fail,"EVENT_UNKNOWN-769264ece5,EVENT_UNKNOWN-7023b34e15,EVENT_UNKNOWN-2cc7858ad5,EVENT_UNKNOWN-6b8cfbc4f1","Bốn đoạn có bằng chứng bị che vẫn dùng false, cần đặt unknown.",Codex,2026-12-07,68483fe04394
+B,B7,g01-c3,g01-c3/after,fail,EVENT_STATE_CONFLICT-9661aa514b,"Xuất được event, nhưng biên đầu chưa khớp frame bắt đầu ngáp và bốn đoạn che khuất cần unknown.",Codex,2026-12-07,68483fe04394
+A,A6,g01-c3r,g01-c3r/after,pass,,"Bản after có một group khác 0 cho box và đủ 7 skeleton, 50 ID trên mỗi ảnh.",Codex,2026-12-07,68483fe04394
+A,A7,g01-c3r,g01-c3r/after,,,Đã chạy kiểm kiểu dữ liệu và phạm vi; chờ đối chiếu hình học hoặc review ảnh.,,,68483fe04394
+A,A8,g01-c3r,g01-c3r/after,pass,,"Manifest có nguồn, giấy phép và permission_ref. Mỗi ảnh có một face role=driver. Tâm box phù hợp với mặt chỉ định trong gói LaPa.",Codex,2026-12-07,68483fe04394

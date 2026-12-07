@@ -21,6 +21,16 @@ Machine: macOS 26 (Darwin 25.5, Apple Silicon). CVAT Community 2.75.1 (Docker, l
 | `python -m pytest -q` | 78 passed, 7 skipped với `PYTHONUTF8=1`. |
 | `python -m dms_lab demo rehearse --mode offline` | PASS trên bộ dữ liệu diễn tập offline. |
 
+## Kiểm bản nháp bài nộp g01 ngày 07/12/2026
+
+| Phần kiểm | Kết quả |
+|---|---|
+| `normalize` và `check` từ ZIP trong `submission/` | Mỗi lượt có 1.440 frame, 12 ảnh và 600 điểm. Before có 14 error và 3 review, after có 0 error và 6 review. |
+| `compare --intersect` | Đối chiếu lượt tự gán lại c1 trên 480 frame và 150 điểm. Hai lượt khác ở 45 frame và 3 điểm ngoài dung sai. Lượt tự gán thiếu 2 event đủ ngưỡng. |
+| `qc` | Hold cho cả hai lượt vì thiếu bản gán độc lập. Lỗi biên ngáp và xử lý event khi bị che ở c3 được ghi trong `review_log.csv`. |
+| `python -m pytest -q` | 78 passed, 7 skipped với `PYTHONUTF8=1`. |
+| `python -m dms_lab demo rehearse --mode offline` | PASS trên bộ dữ liệu diễn tập offline. |
+
 ## Kiểm lại sau khi sửa xác thực và rubric ngày 06/12/2026
 
 | Phần kiểm | Kết quả |
